@@ -23,7 +23,7 @@ jobs:
           cache: gradle
 
       - name: Build JAR
-        run: gradle build --no-daemon
+        run: gradle jar --no-daemon
 
       - name: Upload mod JAR artifact
         uses: actions/upload-artifact@v4
