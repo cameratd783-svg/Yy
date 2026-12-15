@@ -70,5 +70,5 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
     into "build/generated/sources/modMetadata"
 }
 
-sourceSets.main.resources.generatedDir generateModMetadata
+sourceSets.main.resources.srcDir generateModMetadata.flatMap { it.destinationDir }
 neoForge.ideSyncTask generateModMetadata
